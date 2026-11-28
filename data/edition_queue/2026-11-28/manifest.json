@@ -1,8 +1,11 @@
 {
   "date": "2026-11-28",
   "links_file": "docs/links/posts/2026-11-28-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-11-28T15:47:42Z",
+  "published_links_file": "docs/links/posts/2026-11-28-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-11-28-existence-verification-q3.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-11-28-existence-verification-q3.md",
   "theme": "reality glitches",
-  "updated_at": "2026-11-27T16:25:06Z"
+  "updated_at": "2026-11-28T15:18:06Z"
 }

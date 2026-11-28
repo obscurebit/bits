@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-11-28-edition-303/" class="archive-item">
+    <div class="archive-item__number">303</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">November 28, 2026</span>
+      <h3 class="archive-item__title">Edition #303</h3>
+      <p class="archive-item__excerpt">Reality Glitches · The stamp pad had gone crusty violet again. She stabbed the syringe needle through the dried surface, depressed the plunger, watched generic purple fluid bleed...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Reality Glitches</span><span class="archive-item__genre" title="Satire of systems, credentials, or institutional language">Satire of systems</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-11-27-edition-302/" class="archive-item">
     <div class="archive-item__number">302</div>
     <div class="archive-item__content">
