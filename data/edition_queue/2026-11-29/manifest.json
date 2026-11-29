@@ -1,8 +1,11 @@
 {
   "date": "2026-11-29",
   "links_file": "docs/links/posts/2026-11-29-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-11-29T15:50:36Z",
+  "published_links_file": "docs/links/posts/2026-11-29-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-11-29-the-weight-ticket.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-11-29-the-weight-ticket.md",
   "theme": "emergent intelligence",
-  "updated_at": "2026-11-28T15:18:06Z"
+  "updated_at": "2026-11-29T15:20:07Z"
 }

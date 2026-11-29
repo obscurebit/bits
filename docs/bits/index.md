@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-11-29-the-weight-ticket/" class="archive-item">
+    <div class="archive-item__number">304</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">November 29, 2026</span>
+      <h3 class="archive-item__title">The Weight Ticket</h3>
+      <p class="archive-item__excerpt">The scale ticket prints before the truck stops rolling. Carbon copy, three-part, the middle sheet pink as a blush. Driver hands it through the window ...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Emergent Intelligence</span><span class="archive-item__genre" title="Tender romance complicated by one impossible condition">Tender romance complicated by one impossible condition</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-11-28-existence-verification-q3/" class="archive-item">
     <div class="archive-item__number">303</div>
     <div class="archive-item__content">
