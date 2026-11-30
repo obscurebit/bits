@@ -1,8 +1,11 @@
 {
   "date": "2026-11-30",
   "links_file": "docs/links/posts/2026-11-30-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-11-30T19:24:22Z",
+  "published_links_file": "docs/links/posts/2026-11-30-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-11-30-the-clipboard.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-11-30-the-clipboard.md",
   "theme": "memory manipulation",
-  "updated_at": "2026-11-29T15:20:07Z"
+  "updated_at": "2026-11-30T18:49:55Z"
 }

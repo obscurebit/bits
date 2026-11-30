@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-11-30-edition-305/" class="archive-item">
+    <div class="archive-item__number">305</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">November 30, 2026</span>
+      <h3 class="archive-item__title">Edition #305</h3>
+      <p class="archive-item__excerpt">Memory Manipulation · The clipboard hit the Formica with a sound like a gavel. We watched the pen cap click, once, twice, a nervous tic against the damp chill of the probate office m...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Memory Manipulation</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-11-29-edition-304/" class="archive-item">
     <div class="archive-item__number">304</div>
     <div class="archive-item__content">
