@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-02-the-weight-of-notions/" class="archive-item">
+    <div class="archive-item__number">307</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 02, 2026</span>
+      <h3 class="archive-item__title">The Weight of Notions</h3>
+      <p class="archive-item__excerpt">Going up. Notions. Millinery. Ready-to-wear. Third floor, lingerie and corsets, the wire stays biting through the pink tissue paper. Fourth floor, hou...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Underground Networks</span><span class="archive-item__genre" title="Character study where the strange thing stays partly offstage">Character study where the strange thing stays partly offstage</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-11-30-the-clipboard/" class="archive-item">
     <div class="archive-item__number">305</div>
     <div class="archive-item__content">

@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-02-edition-307/" class="archive-item">
+    <div class="archive-item__number">307</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 02, 2026</span>
+      <h3 class="archive-item__title">Edition #307</h3>
+      <p class="archive-item__excerpt">Underground Networks · Going up. Notions. Millinery. Ready-to-wear. Third floor, lingerie and corsets, the wire stays biting through the pink tissue paper. Fourth floor, housewares, t...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Underground Networks</span><span class="archive-item__genre" title="Character study where the strange thing stays partly offstage">Character study where the strange thing stays partly offstage</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-11-30-edition-305/" class="archive-item">
     <div class="archive-item__number">305</div>
     <div class="archive-item__content">
