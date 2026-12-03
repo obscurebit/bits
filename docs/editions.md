@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-03-edition-308/" class="archive-item">
+    <div class="archive-item__number">308</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 03, 2026</span>
+      <h3 class="archive-item__title">Edition #308</h3>
+      <p class="archive-item__excerpt">Biological Computing · You peel the third label from the jammed roll, the adhesive leaving a ghost of itself on your thumbnail. 7734 DR KIM STAT. The pager on your hip chimes again, t...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Biological Computing</span><span class="archive-item__genre" title="Noir-ish social observation rather than detective plotting">Noir-ish social observation rather than detective plotting</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-02-edition-307/" class="archive-item">
     <div class="archive-item__number">307</div>
     <div class="archive-item__content">
