@@ -1,8 +1,11 @@
 {
   "date": "2026-12-04",
   "links_file": "docs/links/posts/2026-12-04-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-04T14:58:56Z",
+  "published_links_file": "docs/links/posts/2026-12-04-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-04-the-marker.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-04-the-marker.md",
   "theme": "signal from nowhere",
-  "updated_at": "2026-12-03T06:44:09Z"
+  "updated_at": "2026-12-04T14:34:10Z"
 }

@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-04-the-marker/" class="archive-item">
+    <div class="archive-item__number">309</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 04, 2026</span>
+      <h3 class="archive-item__title">The Marker</h3>
+      <p class="archive-item__excerpt">The marker smelled like dry-erase solvent and the black pepper jack cheese someone had left sweating in the produce bin. Mara capped it with her teeth...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Signal From Nowhere</span><span class="archive-item__genre" title="Ghost story energy without old haunted-house defaults">Ghost story energy without old haunted-house defaults</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-03-the-wristband-printer/" class="archive-item">
     <div class="archive-item__number">308</div>
     <div class="archive-item__content">
