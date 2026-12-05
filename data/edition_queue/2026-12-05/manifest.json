@@ -1,8 +1,11 @@
 {
   "date": "2026-12-05",
   "links_file": "docs/links/posts/2026-12-05-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-05T15:53:01Z",
+  "published_links_file": "docs/links/posts/2026-12-05-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-05-the-blue-folder.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-05-the-blue-folder.md",
   "theme": "recursive realities",
-  "updated_at": "2026-12-04T14:34:10Z"
+  "updated_at": "2026-12-05T15:24:59Z"
 }

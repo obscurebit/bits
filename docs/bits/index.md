@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-05-the-blue-folder/" class="archive-item">
+    <div class="archive-item__number">310</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 05, 2026</span>
+      <h3 class="archive-item__title">The Blue Folder</h3>
+      <p class="archive-item__excerpt">The scanner ate the W-2. Again. I watched the rollers grab the corner and vanish it into the warm dark of the machine, the same way it had swallowed G...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Recursive Realities</span><span class="archive-item__genre" title="Character study where the strange thing stays partly offstage">Character study where the strange thing stays partly offstage</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-04-the-marker/" class="archive-item">
     <div class="archive-item__number">309</div>
     <div class="archive-item__content">
