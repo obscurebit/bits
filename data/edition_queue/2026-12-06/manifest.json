@@ -1,8 +1,11 @@
 {
   "date": "2026-12-06",
   "links_file": "docs/links/posts/2026-12-06-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-06T15:54:38Z",
+  "published_links_file": "docs/links/posts/2026-12-06-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-06-the-coin.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-06-the-coin.md",
   "theme": "edge of maps",
-  "updated_at": "2026-12-05T15:24:59Z"
+  "updated_at": "2026-12-06T15:27:19Z"
 }

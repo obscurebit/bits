@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-06-the-coin/" class="archive-item">
+    <div class="archive-item__number">311</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 06, 2026</span>
+      <h3 class="archive-item__title">The Coin</h3>
+      <p class="archive-item__excerpt">We heard the gate rattle at 5:17 a.m., the night man's cough rattling behind it. Mr. Velez, late again, his lunch pail dented where the forklift clipp...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Edge Of Maps</span><span class="archive-item__genre" title="Ghost story energy without old haunted-house defaults">Ghost story energy without old haunted-house defaults</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-05-the-blue-folder/" class="archive-item">
     <div class="archive-item__number">310</div>
     <div class="archive-item__content">
