@@ -1,8 +1,11 @@
 {
   "date": "2026-12-07",
   "links_file": "docs/links/posts/2026-12-07-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-07T19:29:27Z",
+  "published_links_file": "docs/links/posts/2026-12-07-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-07-the-cabinet-on-14th-and-k.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-07-the-cabinet-on-14th-and-k.md",
   "theme": "maintenance myths",
-  "updated_at": "2026-12-06T15:27:19Z"
+  "updated_at": "2026-12-07T18:53:32Z"
 }

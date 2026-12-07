@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-07-the-cabinet-on-14th-and-k/" class="archive-item">
+    <div class="archive-item__number">312</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 07, 2026</span>
+      <h3 class="archive-item__title">The Cabinet on 14th and K</h3>
+      <p class="archive-item__excerpt">I drive the bucket truck to 14th and K because the conflict monitor at the northwest corner has been chattering since Tuesday. The cabinet door seal r...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Maintenance Myths</span><span class="archive-item__genre" title="Satire of systems, credentials, or institutional language">Satire of systems</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-06-the-coin/" class="archive-item">
     <div class="archive-item__number">311</div>
     <div class="archive-item__content">
