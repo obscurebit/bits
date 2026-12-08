@@ -1,8 +1,11 @@
 {
   "date": "2026-12-08",
   "links_file": "docs/links/posts/2026-12-08-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-08T18:25:43Z",
+  "published_links_file": "docs/links/posts/2026-12-08-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-08-the-verification-form.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-08-the-verification-form.md",
   "theme": "counterfeit realities",
-  "updated_at": "2026-12-07T18:53:32Z"
+  "updated_at": "2026-12-08T17:57:00Z"
 }

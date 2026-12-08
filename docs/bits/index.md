@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-08-the-verification-form/" class="archive-item">
+    <div class="archive-item__number">313</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 08, 2026</span>
+      <h3 class="archive-item__title">THE VERIFICATION FORM</h3>
+      <p class="archive-item__excerpt">NOTICE: ALL SUBSTITUTE PARAPROFESSIONALS MUST COMPLETE DAILY VERIFICATION FORM 77-B PRIOR TO 8:15 AM CHECK-IN. FAILURE TO SUBMIT RENDERS ASSIGNMENT VO...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Counterfeit Realities</span><span class="archive-item__genre" title="Satire of systems, credentials, or institutional language">Satire of systems</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-07-the-cabinet-on-14th-and-k/" class="archive-item">
     <div class="archive-item__number">312</div>
     <div class="archive-item__content">
