@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-09-the-gauge-on-the-return-line/" class="archive-item">
+    <div class="archive-item__number">314</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 09, 2026</span>
+      <h3 class="archive-item__title">The Gauge on the Return Line</h3>
+      <p class="archive-item__excerpt">Mrs. Kettering arrived at 6:58 a.m., her silk stockings already laddering at the ankle, her mouth set in the thin line that meant she had rehearsed th...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Municipal Weirdness</span><span class="archive-item__genre" title="Satire of systems, credentials, or institutional language">Satire of systems</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-08-the-verification-form/" class="archive-item">
     <div class="archive-item__number">313</div>
     <div class="archive-item__content">

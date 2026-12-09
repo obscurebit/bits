@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-09-edition-314/" class="archive-item">
+    <div class="archive-item__number">314</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 09, 2026</span>
+      <h3 class="archive-item__title">Edition #314</h3>
+      <p class="archive-item__excerpt">Municipal Weirdness · Mrs. Kettering arrived at 6:58 a.m., her silk stockings already laddering at the ankle, her mouth set in the thin line that meant she had rehearsed the complain...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Municipal Weirdness</span><span class="archive-item__genre" title="Satire of systems, credentials, or institutional language">Satire of systems</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-08-edition-313/" class="archive-item">
     <div class="archive-item__number">313</div>
     <div class="archive-item__content">
