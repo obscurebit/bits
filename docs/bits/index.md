@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-10-the-manifest-week-34/" class="archive-item">
+    <div class="archive-item__number">315</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 10, 2026</span>
+      <h3 class="archive-item__title">The Manifest, Week 34</h3>
+      <p class="archive-item__excerpt">06:12. Dock 4. Pallet 7B. Exception: RECIPIENT REFUSED — "Tell them I'm dead."</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Small Gods Of Commerce</span><span class="archive-item__genre" title="Moral fable disguised as a very specific modern problem">Moral fable disguised as a very specific modern problem</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-09-the-gauge-on-the-return-line/" class="archive-item">
     <div class="archive-item__number">314</div>
     <div class="archive-item__content">

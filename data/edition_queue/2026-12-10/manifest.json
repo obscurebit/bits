@@ -1,8 +1,11 @@
 {
   "date": "2026-12-10",
   "links_file": "docs/links/posts/2026-12-10-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-10T22:42:49Z",
+  "published_links_file": "docs/links/posts/2026-12-10-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-10-the-manifest-week-34.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-10-the-manifest-week-34.md",
   "theme": "small gods of commerce",
-  "updated_at": "2026-12-09T20:20:29Z"
+  "updated_at": "2026-12-10T22:14:17Z"
 }

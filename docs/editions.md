@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-10-edition-315/" class="archive-item">
+    <div class="archive-item__number">315</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 10, 2026</span>
+      <h3 class="archive-item__title">Edition #315</h3>
+      <p class="archive-item__excerpt">Small Gods Of Commerce · 06:12. Dock 4. Pallet 7B. Exception: RECIPIENT REFUSED — "Tell them I'm dead."</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Small Gods Of Commerce</span><span class="archive-item__genre" title="Moral fable disguised as a very specific modern problem">Moral fable disguised as a very specific modern problem</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-09-edition-314/" class="archive-item">
     <div class="archive-item__number">314</div>
     <div class="archive-item__content">
