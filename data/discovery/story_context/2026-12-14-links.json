@@ -1,0 +1,59 @@
+{
+  "date": "2026-12-14",
+  "theme": "lighthouse logistics",
+  "links_direction": "lighthouse supply manifests, light station logbooks, USLHS provisioning records, fog signal fuel consumption, keeper provisioning lists",
+  "motifs": [
+    "Hansen",
+    "Heceta",
+    "Head",
+    "Heceta Head",
+    "50 years",
+    "in 1867",
+    "in 1904",
+    "PDF download",
+    "Group",
+    "Message",
+    "Letter",
+    "March"
+  ],
+  "interesting_bits": [
+    "50 years",
+    "in 1867",
+    "in 1904",
+    "PDF download",
+    "\" E10a was last reported in May 2006. References 1. Israeli \"",
+    "On March 15, 2006"
+  ],
+  "links": [
+    {
+      "title": "Heceta House: A History and Architectural Survey (Section 1: History)",
+      "url": "https://www.npshistory.com/publications/usfs/region/6/siuslaw/heceta-house/sec1-2.htm",
+      "concepts": [
+        "Hansen",
+        "Heceta",
+        "Head",
+        "Heceta Head"
+      ],
+      "reason": "A richly detailed historical survey section on Heceta Head Light Station keepers, revealing specific names, nationalities, salary structures frozen for 50 years, family life, and a"
+    },
+    {
+      "title": "64956 Native Afforestation Programme Feasibility Of A Network Of Seed Orchards Vs Seed Islands",
+      "url": "https://www.mpi.govt.nz/dmsdocument/64956-Native-Afforestation-Programme-Feasibility-of-a-network-of-seed-orchards-vs-seed-islands",
+      "concepts": [
+        "64956 Native Afforestation Programme Feasibility Of A Network Of Seed Orchards Vs Seed Islands"
+      ],
+      "reason": "Government feasibility study comparing seed orchard networks vs seed islands for native afforestation in New Zealand. Highly relevant to seed orchard management theme with specific"
+    },
+    {
+      "title": "E10 \u203a  Priyom.org",
+      "url": "https://priyom.org/number-stations/english/e10",
+      "concepts": [
+        "Group",
+        "Message",
+        "Letter",
+        "March"
+      ],
+      "reason": "A meticulously documented page on a specific Israeli numbers station (E10) with its unique NATO phonetic alphabet format, seven simultaneous sub-stations with distinct 3-letter IDs"
+    }
+  ]
+}

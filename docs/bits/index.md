@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-11-remarks/" class="archive-item">
+    <div class="archive-item__number">316</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 11, 2026</span>
+      <h3 class="archive-item__title">Remarks</h3>
+      <p class="archive-item__excerpt">04/15. Affidavit of Residency. $15. Signer claimed the apartment above the laundromat on 4th; landlord requires notarized proof for the school distric...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Quantum Mysteries</span><span class="archive-item__genre" title="Tender romance complicated by one impossible condition">Tender romance complicated by one impossible condition</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-10-the-manifest-week-34/" class="archive-item">
     <div class="archive-item__number">315</div>
     <div class="archive-item__content">
