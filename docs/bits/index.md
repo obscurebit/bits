@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-12-the-retention-schedule/" class="archive-item">
+    <div class="archive-item__number">317</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 12, 2026</span>
+      <h3 class="archive-item__title">The Retention Schedule</h3>
+      <p class="archive-item__excerpt">You would have capped the line in '98. You would have thrown the binder out. You didn't. Now the capsule sits on your desk, dented brass and cracked l...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Forgotten Technology</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-11-remarks/" class="archive-item">
     <div class="archive-item__number">316</div>
     <div class="archive-item__content">
