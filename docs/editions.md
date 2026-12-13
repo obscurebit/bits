@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-13-edition-318/" class="archive-item">
+    <div class="archive-item__number">318</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 13, 2026</span>
+      <h3 class="archive-item__title">Edition #318</h3>
+      <p class="archive-item__excerpt">Digital Archaeology · "Sign here, initial there, and for the love of God don't smudge the carbon — we only get one shot at the yellow copy."</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Digital Archaeology</span><span class="archive-item__genre" title="Character study where the strange thing stays partly offstage">Character study where the strange thing stays partly offstage</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-12-edition-317/" class="archive-item">
     <div class="archive-item__number">317</div>
     <div class="archive-item__content">

@@ -1,8 +1,11 @@
 {
   "date": "2026-12-13",
   "links_file": "docs/links/posts/2026-12-13-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-13T21:35:49Z",
+  "published_links_file": "docs/links/posts/2026-12-13-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-13-the-stamp-pad.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-13-the-stamp-pad.md",
   "theme": "digital archaeology",
-  "updated_at": "2026-12-12T21:52:15Z"
+  "updated_at": "2026-12-13T21:09:13Z"
 }
