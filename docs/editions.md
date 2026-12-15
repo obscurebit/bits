@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-15-edition-320/" class="archive-item">
+    <div class="archive-item__number">320</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 15, 2026</span>
+      <h3 class="archive-item__title">Edition #320</h3>
+      <p class="archive-item__excerpt">Time Anomalies · I.</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Time Anomalies</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-13-edition-318/" class="archive-item">
     <div class="archive-item__number">318</div>
     <div class="archive-item__content">

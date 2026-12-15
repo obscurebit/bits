@@ -1,8 +1,11 @@
 {
   "date": "2026-12-15",
   "links_file": "docs/links/posts/2026-12-15-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-15T02:06:04Z",
+  "published_links_file": "docs/links/posts/2026-12-15-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-15-the-voucher.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-15-the-voucher.md",
   "theme": "time anomalies",
-  "updated_at": "2026-12-13T21:09:13Z"
+  "updated_at": "2026-12-15T01:07:42Z"
 }
