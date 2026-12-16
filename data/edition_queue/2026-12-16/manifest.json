@@ -1,8 +1,11 @@
 {
   "date": "2026-12-16",
   "links_file": "docs/links/posts/2026-12-16-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-16T02:41:47Z",
+  "published_links_file": "docs/links/posts/2026-12-16-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-16-the-clicker-at-crossing-7.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-16-the-clicker-at-crossing-7.md",
   "theme": "parallel dimensions",
-  "updated_at": "2026-12-15T01:07:42Z"
+  "updated_at": "2026-12-16T02:05:34Z"
 }

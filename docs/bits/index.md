@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-16-the-clicker-at-crossing-7/" class="archive-item">
+    <div class="archive-item__number">321</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 16, 2026</span>
+      <h3 class="archive-item__title">The Clicker at Crossing 7</h3>
+      <p class="archive-item__excerpt">The clicker froze at 4,382 the day Marta's hip gave out on the curb. She wore it on a lanyard now, the metal cold against her sternum through two card...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Parallel Dimensions</span><span class="archive-item__genre" title="Quiet literary realism with one impossible pressure point">Quiet literary realism with one impossible pressure point</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-15-the-voucher/" class="archive-item">
     <div class="archive-item__number">320</div>
     <div class="archive-item__content">

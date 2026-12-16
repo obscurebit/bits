@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-16-edition-321/" class="archive-item">
+    <div class="archive-item__number">321</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 16, 2026</span>
+      <h3 class="archive-item__title">Edition #321</h3>
+      <p class="archive-item__excerpt">Parallel Dimensions · The clicker froze at 4,382 the day Marta's hip gave out on the curb. She wore it on a lanyard now, the metal cold against her sternum through two cardigans, cou...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Parallel Dimensions</span><span class="archive-item__genre" title="Quiet literary realism with one impossible pressure point">Quiet literary realism with one impossible pressure point</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-15-edition-320/" class="archive-item">
     <div class="archive-item__number">320</div>
     <div class="archive-item__content">
