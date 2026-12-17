@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-17-edition-322/" class="archive-item">
+    <div class="archive-item__number">322</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 17, 2026</span>
+      <h3 class="archive-item__title">Edition #322</h3>
+      <p class="archive-item__excerpt">Synthetic Life · MARTA PARKS HER CART alongside the bolted bench. The shelter smells of wet wool and the vending machine's burnt coffee. The arrival board flickers: 12 MIN, 12 M...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Synthetic Life</span><span class="archive-item__genre" title="Workplace comedy with a speculative inconvenience">Workplace comedy with a speculative inconvenience</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-16-edition-321/" class="archive-item">
     <div class="archive-item__number">321</div>
     <div class="archive-item__content">

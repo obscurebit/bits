@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-17-the-bench-is-not-a-bed/" class="archive-item">
+    <div class="archive-item__number">322</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 17, 2026</span>
+      <h3 class="archive-item__title">The Bench Is Not A Bed</h3>
+      <p class="archive-item__excerpt">MARTA PARKS HER CART alongside the bolted bench. The shelter smells of wet wool and the vending machine's burnt coffee. The arrival board flickers: 12...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Synthetic Life</span><span class="archive-item__genre" title="Workplace comedy with a speculative inconvenience">Workplace comedy with a speculative inconvenience</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-16-the-clicker-at-crossing-7/" class="archive-item">
     <div class="archive-item__number">321</div>
     <div class="archive-item__content">
