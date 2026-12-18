@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-18-edition-323/" class="archive-item">
+    <div class="archive-item__number">323</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 18, 2026</span>
+      <h3 class="archive-item__title">Edition #323</h3>
+      <p class="archive-item__excerpt">Cryptographic Secrets · WASH 04:12</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Cryptographic Secrets</span><span class="archive-item__genre" title="Moral fable disguised as a very specific modern problem">Moral fable disguised as a very specific modern problem</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-17-edition-322/" class="archive-item">
     <div class="archive-item__number">322</div>
     <div class="archive-item__content">
