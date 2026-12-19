@@ -1,8 +1,11 @@
 {
   "date": "2026-12-19",
   "links_file": "docs/links/posts/2026-12-19-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-19T12:09:45Z",
+  "published_links_file": "docs/links/posts/2026-12-19-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-19-the-glycol-log.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-19-the-glycol-log.md",
   "theme": "abandoned stations",
-  "updated_at": "2026-12-18T12:19:57Z"
+  "updated_at": "2026-12-19T11:44:12Z"
 }

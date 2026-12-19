@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-19-the-glycol-log/" class="archive-item">
+    <div class="archive-item__number">324</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 19, 2026</span>
+      <h3 class="archive-item__title">The Glycol Log</h3>
+      <p class="archive-item__excerpt">" — sign here, initial there, and nobody asks why the pump hasn't turned since the Obama administration."</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Abandoned Stations</span><span class="archive-item__genre" title="Workplace comedy with a speculative inconvenience">Workplace comedy with a speculative inconvenience</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-18-the-notary-at-spin-cycle/" class="archive-item">
     <div class="archive-item__number">323</div>
     <div class="archive-item__content">

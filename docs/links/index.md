@@ -10,6 +10,15 @@ description: Daily curated discoveries from the hidden corners of the web
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-19-daily-links/" class="archive-item archive-item--links">
+    <div class="archive-item__number">324</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 19, 2026</span>
+      <div class="archive-item__tags"><span class="archive-item__theme">Abandoned Stations</span></div>
+    </div>
+    <span class="archive-item__category">0 Links</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-18-daily-links/" class="archive-item archive-item--links">
     <div class="archive-item__number">323</div>
     <div class="archive-item__content">
