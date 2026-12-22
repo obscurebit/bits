@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-22-the-chore-wheel/" class="archive-item">
+    <div class="archive-item__number">327</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 22, 2026</span>
+      <h3 class="archive-item__title">The Chore Wheel</h3>
+      <p class="archive-item__excerpt">Monday: Clean Lint Trap — You.</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Memory Manipulation</span><span class="archive-item__genre" title="Character study where the strange thing stays partly offstage">Character study where the strange thing stays partly offstage</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-19-the-glycol-log/" class="archive-item">
     <div class="archive-item__number">324</div>
     <div class="archive-item__content">

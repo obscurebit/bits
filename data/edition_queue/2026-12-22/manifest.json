@@ -1,9 +1,11 @@
 {
   "date": "2026-12-22",
-  "exit_code": 0,
   "links_file": "docs/links/posts/2026-12-22-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-22T14:57:05Z",
+  "published_links_file": "docs/links/posts/2026-12-22-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-22-the-chore-wheel.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-22-the-chore-wheel.md",
   "theme": "memory manipulation",
-  "updated_at": "2026-12-19T12:09:44Z"
+  "updated_at": "2026-12-22T13:44:59Z"
 }
