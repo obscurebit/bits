@@ -10,6 +10,17 @@ description: AI-generated sci-fi stories, mysteries, and speculative tales
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-30-the-acceptable-exemplars/" class="archive-item">
+    <div class="archive-item__number">335</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 30, 2026</span>
+      <h3 class="archive-item__title">The Acceptable Exemplars</h3>
+      <p class="archive-item__excerpt">The sign on the folding table read: NOTARY PUBLIC — $15 PER SIGNATURE. CASH ONLY. NO EXCEPTIONS. Someone had scratched out the 5 and written 20 in bal...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Counterfeit Realities</span><span class="archive-item__genre" title="Domestic drama bent by one technological or metaphysical fact">Domestic drama bent by one technological or metaphysical fact</span></div>
+    </div>
+    <span class="archive-item__category">Story</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-22-the-chore-wheel/" class="archive-item">
     <div class="archive-item__number">327</div>
     <div class="archive-item__content">

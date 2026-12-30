@@ -1,0 +1,59 @@
+{
+  "date": "2027-01-01",
+  "theme": "maintenance rituals",
+  "links_direction": "preventive maintenance logs public works departments, steam tunnel operator forums, legacy elevator technician manuals, water system flushing schedules municipal, lighthouse keeper duty logs modern",
+  "motifs": [
+    "1997 Levine Optialityinbiologicalandartificialnetworks",
+    "PDF download",
+    "Heceta",
+    "Heceta Head",
+    "Oregon",
+    "Spain",
+    "\"Siuslaw and Willamette Valleys, 1850-91,\"",
+    "On July 30, 1775",
+    "in 1780",
+    "Biology",
+    "Systems",
+    "Systems Biology"
+  ],
+  "interesting_bits": [
+    "PDF download",
+    "\"Siuslaw and Willamette Valleys, 1850-91,\"",
+    "On July 30, 1775",
+    "in 1780",
+    "in 1968",
+    "in 2000"
+  ],
+  "links": [
+    {
+      "title": "1997 Levine Optialityinbiologicalandartificialnetworks",
+      "url": "https://gwern.net/doc/ai/nn/1997-levine-optialityinbiologicalandartificialnetworks.pdf",
+      "concepts": [
+        "1997 Levine Optialityinbiologicalandartificialnetworks"
+      ],
+      "reason": "A 1997 academic paper by Simon Levine comparing optimality principles in biological vs artificial neural networks \u2014 directly relevant to biological computing's theoretical foundati"
+    },
+    {
+      "title": "Heceta House: A History and Architectural Survey (Section 1: History)",
+      "url": "https://www.npshistory.com/publications/usfs/region/6/siuslaw/heceta-house/sec1-1.htm",
+      "concepts": [
+        "Heceta",
+        "Heceta Head",
+        "Oregon",
+        "Spain"
+      ],
+      "reason": "Solid historical survey of Heceta Head's namesake and early exploration, but reads like a standard NPS architectural report section \u2014 useful context, not a vivid keeper's-eye view"
+    },
+    {
+      "title": "Philosophy of Systems and Synthetic Biology (Stanford Encyclopedia of Philosophy)",
+      "url": "https://www.marginalia-search.com/r/1/46746356942547/8jjscg3joj?hash=XBFow7gqxCUQCp1G-_GWOwoDBlfLiejs7mhG3i8Onns",
+      "concepts": [
+        "Biology",
+        "Systems",
+        "Systems Biology",
+        "Synthetic Biology"
+      ],
+      "reason": "fallback heuristic"
+    }
+  ]
+}
