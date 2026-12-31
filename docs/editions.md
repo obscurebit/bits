@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2026-12-31-edition-336/" class="archive-item">
+    <div class="archive-item__number">336</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">December 31, 2026</span>
+      <h3 class="archive-item__title">Edition #336</h3>
+      <p class="archive-item__excerpt">Municipal Weirdness · You will take the pink slip from her hand. You will not flinch when the carbon tears.</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Municipal Weirdness</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-30-edition-335/" class="archive-item">
     <div class="archive-item__number">335</div>
     <div class="archive-item__content">

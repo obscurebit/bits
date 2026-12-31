@@ -1,9 +1,11 @@
 {
   "date": "2026-12-31",
-  "exit_code": 0,
   "links_file": "docs/links/posts/2026-12-31-daily-links.md",
-  "status": "prepared",
+  "published_at": "2026-12-31T14:37:43Z",
+  "published_links_file": "docs/links/posts/2026-12-31-daily-links.md",
+  "published_story_file": "docs/bits/posts/2026-12-31-the-voucher.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2026-12-31-the-voucher.md",
   "theme": "municipal weirdness",
-  "updated_at": "2026-12-30T14:45:20Z"
+  "updated_at": "2026-12-31T14:09:48Z"
 }
