@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2027-01-01-edition-337/" class="archive-item">
+    <div class="archive-item__number">337</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">January 01, 2027</span>
+      <h3 class="archive-item__title">Edition #337</h3>
+      <p class="archive-item__excerpt">Maintenance Rituals · FREE CHLORINE RESIDUAL — MINIMUM 0.2 MG/L AT ALL POINTS. ENTRIES IN INK. NO ERASURES. SUPERINTENDENT SIGNATURE REQUIRED FRIDAY 4 PM.</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Maintenance Rituals</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2026-12-31-edition-336/" class="archive-item">
     <div class="archive-item__number">336</div>
     <div class="archive-item__content">
