@@ -10,6 +10,17 @@ description: Browse previous daily editions of Obscure Bit
 </div>
 
 <div class="archive-list">
+  <a href="posts/2027-01-02-edition-338/" class="archive-item">
+    <div class="archive-item__number">338</div>
+    <div class="archive-item__content">
+      <span class="archive-item__date">January 02, 2027</span>
+      <h3 class="archive-item__title">Edition #338</h3>
+      <p class="archive-item__excerpt">Reality Glitches · You do not cut the line at the Bureau of Minor Rectifications. You wait. The air smells of lemon floor wax, reheated cabbage, and the particular ozone of a thou...</p>
+      <div class="archive-item__tags"><span class="archive-item__theme">Reality Glitches</span><span class="archive-item__genre" title="Caper energy at a human scale">Caper energy at a human scale</span></div>
+    </div>
+    <span class="archive-item__category">Edition</span>
+    <span class="archive-item__arrow">→</span>
+  </a>
   <a href="posts/2027-01-01-edition-337/" class="archive-item">
     <div class="archive-item__number">337</div>
     <div class="archive-item__content">

@@ -1,8 +1,11 @@
 {
   "date": "2027-01-02",
   "links_file": "docs/links/posts/2027-01-02-daily-links.md",
-  "status": "prepared",
+  "published_at": "2027-01-02T13:47:37Z",
+  "published_links_file": "docs/links/posts/2027-01-02-daily-links.md",
+  "published_story_file": "docs/bits/posts/2027-01-02-the-queue-moves-at-the-speed.md",
+  "status": "published",
   "story_file": "docs/bits/posts/2027-01-02-the-queue-moves-at-the-speed.md",
   "theme": "reality glitches",
-  "updated_at": "2027-01-01T14:45:14Z"
+  "updated_at": "2027-01-02T13:19:31Z"
 }
